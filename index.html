@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AMANN BHATIA — PROJECTS</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#060606;--ink:#fff;--muted:#9da4ab;--accent:#ffd166;--gap:28px}
+    html,body{height:100%;margin:0;background:var(--bg);color:var(--ink);font-family:Fraunces,Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial}
+
+    /* FORCE ALL TEXT TO UPPERCASE */
+    body{letter-spacing:0.6px;text-transform:uppercase}
+
+    /* LAYOUT */
+    .wrap{max-width:1400px;margin:3vh auto;padding:6vh 5vw}
+    header{display:flex;justify-content:space-between;align-items:center}
+    .brand{display:flex;flex-direction:column}
+    .logo{font-weight:900;font-size:20px}
+    .sub{color:var(--muted);font-size:11px;margin-top:6px}
+
+    /* HERO */
+    .hero{margin:40px 0 12px}
+    .hero h1{font-size:64px;line-height:0.92;margin:0;font-weight:900}
+    .hero p{margin:14px 0 0;color:var(--muted);font-size:12px;max-width:70ch}
+
+    /* CONTROLS */
+    .controls{display:flex;gap:10px;align-items:center}
+    .ctrl{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:8px 12px;border-radius:10px;font-weight:900;color:var(--ink);cursor:pointer}
+
+    /* GRID */
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:var(--gap);margin-top:28px;align-items:start}
+    @media(max-width:920px){.grid{grid-template-columns:1fr}}
+
+    /* CARD */
+    .card{background:transparent;display:flex;align-items:center;gap:20px;padding:20px;border-radius:12px;border:1px solid rgba(255,255,255,0.02);cursor:pointer;transition:transform .28s cubic-bezier(.2,.9,.2,1),box-shadow .28s}
+    .card:hover{transform:translateY(-10px)}
+
+    /* ART */
+    .art{width:140px;height:92px;border-radius:10px;flex:0 0 140px;display:flex;align-items:center;justify-content:center}
+    .art img{width:100%;height:100%;object-fit:cover;border-radius:10px}
+
+    /* META */
+    .meta{flex:1}
+    .title{font-size:20px;margin:0;font-weight:900}
+    .tiny{color:var(--muted);font-size:11px;margin-top:8px}
+
+    /* ACTION */
+    .action{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+    .open{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:9px 14px;border-radius:10px;font-weight:900;text-decoration:none;color:var(--ink);font-size:13px}
+    .label{font-size:11px;color:var(--muted)}
+
+    /* STORY PANEL */
+    .story{position:fixed;right:36px;top:18vh;max-width:320px;padding:18px;border-radius:12px;background:rgba(255,255,255,0.02);backdrop-filter:blur(6px);color:var(--muted);font-size:13px;pointer-events:none;opacity:0;transform:translateY(6px);transition:opacity .24s,transform .24s}
+    .story.show{opacity:1;transform:translateY(0)}
+
+    /* CURSOR PULSE */
+    .pulse{position:fixed;pointer-events:none;z-index:9999;width:36px;height:36px;border-radius:50%;background:var(--accent);mix-blend-mode:screen;transform:translate(-50%,-50%);opacity:0.9}
+
+    footer{margin-top:42px;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;align-items:center}
+
+    /* KEEP TEXT MINIMAL WHEN PRINTING */
+    @media print{ .controls{display:none} }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">AMANN BHATIA</div>
+        <div class="sub">PROJECT PORTFOLIO • 2025</div>
+      </div>      
+    </header>
+
+    <section class="hero" aria-labelledby="heroTitle">
+      <h1 id="heroTitle">PROJECTS </h1>
+      <p>CLICK OPEN TO VIEW THE WORK.</p>
+    </section>
+
+    <main>
+      <div class="grid" role="list">
+
+        <!-- 1 STARTUP INVESTMENT (GITLINK) -->
+        <article class="card" tabindex="0" role="listitem" data-story="A SEED SPROUTS: MODELS THAT TURN RAW STARTUP SIGNALS INTO INVESTMENT HUNCHES." data-href="https://github.com/bhat1a/AI_Powered_Startup_Investment_Analysis">
+          <div class="art" aria-hidden="true">
+            <!-- CONCEPTUAL IMAGE: GROWTH / SEED -->
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='420' height='260'><rect width='100%' height='100%' fill='%23070707'/><g transform='translate(18,18)'><path d='M20 140 C60 60 140 20 180 80' stroke='%23ffd166' stroke-width='8' fill='none' stroke-linecap='round'/><circle cx='180' cy='80' r='8' fill='%23ffd166'/></g></svg>" alt="concept seed"/>
+          </div>
+
+          <div class="meta">
+            <div class="title">STARTUP INVESTMENT ANALYSIS — 2025</div>
+          </div>
+
+          <div class="action">
+            <a class="open" href="https://github.com/bhat1a/AI_Powered_Startup_Investment_Analysis" target="_blank">OPEN</a>
+            <div class="label">GITLINK</div>
+          </div>
+        </article>
+
+        <!-- 2 CUSTOMER SEGMENTATION (NOTION) -->
+        <article class="card" tabindex="0" role="listitem" data-story="CLUSTERS AND HUMANS: GROUPS EMERGE FROM PATTERNS — WE SEE WHO MATTERS MOST." data-href="https://www.notion.so/esgproject/Customer-Segmentation-Analysis-Using-RFM-K-Means-233dd3ecc28280f683c7ddb51c9feb09">
+          <div class="art" aria-hidden="true">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='420' height='260'><rect width='100%' height='100%' fill='%23070707'/><g transform='translate(18,20)'><circle cx='50' cy='64' r='28' fill='%237bd389'/><circle cx='96' cy='86' r='36' fill='%236fe6b8'/></g></svg>" alt="concept clusters"/>
+          </div>
+
+          <div class="meta">
+            <div class="title">CUSTOMER SEGMENTATION ANALYSIS — 2025</div>
+          </div>
+
+          <div class="action">
+            <a class="open" href="https://www.notion.so/esgproject/Customer-Segmentation-Analysis-Using-RFM-K-Means-233dd3ecc28280f683c7ddb51c9feb09" target="_blank">OPEN</a>
+            <div class="label">NOTION</div>
+          </div>
+        </article>
+
+        <!-- 3 ESG VISUAL ANALYZER (NOTION) -->
+        <article class="card" tabindex="0" role="listitem" data-story="PLANET AS SCORECARD: VISUAL INSIGHTS THAT WEIGHT ENVIRONMENT AND SOCIETY." data-href="https://esgproject.notion.site/ESG-Risk-Sustainability-Scorecard-1-2b0dd3ecc282815992e7db8035eef317?source=copy_link">
+          <div class="art" aria-hidden="true">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='420' height='260'><rect width='100%' height='100%' fill='%23070707'/><g transform='translate(18,18)'><path d='M36 124 C76 84 132 60 170 38' stroke='%239be3ff' stroke-width='8' fill='none' stroke-linecap='round'/><circle cx='216' cy='62' r='10' fill='%239be3ff'/></g></svg>" alt="concept esg"/>
+          </div>
+
+          <div class="meta">
+            <div class="title">ESG VISUAL ANALYZER — 2025</div>
+          </div>
+
+          <div class="action">
+            <a class="open" href="https://esgproject.notion.site/ESG-Risk-Sustainability-Scorecard-1-2b0dd3ecc282815992e7db8035eef317?source=copy_link" target="_blank">OPEN</a>
+            <div class="label">NOTION</div>
+          </div>
+        </article>
+
+        <!-- 4 INDIAN CRIME ANALYSIS (GITLINK) -->
+        <article class="card" tabindex="0" role="listitem" data-story="MAP OF HURDLES: A HISTORICAL LOOK AT WHO IS AFFECTED AND WHERE." data-href="https://github.com/bhat1a/India_Crime_Analysis_SC">
+          <div class="art" aria-hidden="true">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='420' height='260'><rect width='100%' height='100%' fill='%23070707'/><g transform='translate(18,12)'><path d='M60 120 C84 92 124 78 158 70' stroke='%23ff6f91' stroke-width='6' fill='none' stroke-linecap='round'/></g></svg>" alt="concept map"/>
+          </div>
+
+          <div class="meta">
+            <div class="title">INDIAN CRIME ANALYSIS AGAINST SC — 2025</div>
+          </div>
+
+          <div class="action">
+            <a class="open" href="https://github.com/bhat1a/India_Crime_Analysis_SC" target="_blank">OPEN</a>
+            <div class="label">GITLINK</div>
+          </div>
+        </article>
+
+        <!-- 5 STOCK MARKET PREDICTION (GITLINK) -->
+        <article class="card" tabindex="0" role="listitem" data-story="MARKET SIGNALS: A MODEL THAT READS HISTORICAL PRICES AND SUGGESTS FUTURE TRENDS." data-href="https://github.com/bhat1a/Stock_Predictor">
+          <div class="art" aria-hidden="true">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='420' height='260'><rect width='100%' height='100%' fill='%23070707'/><g transform='translate(12,20)'><polyline points='12,100 40,84 68,92 96,56 124,72 152,48 180,60 208,36 236,44' fill='none' stroke='%239be3ff' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/></g></svg>" alt="concept market"/>
+          </div>
+
+          <div class="meta">
+            <div class="title">STOCK MARKET PREDICTION MODEL — 2025</div>
+          </div>
+
+          <div class="action">
+            <a class="open" href="https://github.com/bhat1a/Stock_Predictor" target="_blank">OPEN</a>
+            <div class="label">GITLINK</div>
+          </div>
+        </article>
+
+        <!-- 6 NIFTY50 TABLEAU (TABLEAU PUBLIC) -->
+        <article class="card" tabindex="0" role="listitem" data-story="BROAD MARKET RHYTHMS: A DASHBOARD TRACKING NIFTY TRENDS FROM 2000 TO 2025." data-href="https://public.tableau.com/app/profile/amann.bhatia/viz/Nifty50PerformanceTrackeronTableau2025/Nifty50Performance">
+          <div class="art" aria-hidden="true">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='420' height='260'><rect width='100%' height='100%' fill='%23070707'/><g transform='translate(18,18)'><path d='M20 140 C60 60 140 20 180 80' stroke='%23ffd166' stroke-width='8' fill='none' stroke-linecap='round'/><circle cx='180' cy='80' r='8' fill='%23ffd166'/></g></svg>" alt="concept seed"/>
+          </div>
+
+          <div class="meta">
+            <div class="title">NIFTY50 PERFORMANCE TRACKER ON TABLEAU — 2025</div>
+          </div>
+
+          <div class="action">
+            <a class="open" href="https://public.tableau.com/app/profile/amann.bhatia/viz/Nifty50PerformanceTrackeronTableau2025/Nifty50Performance" target="_blank">OPEN</a>
+            <div class="label">TABLEAU PUBLIC</div>
+          </div>
+        </article>
+
+      </div>
+    </main>
+
+    <footer>
+      <div class="sub">MINIMAL. CONCEPTUAL. INTERACTIVE</div>
+      <div class="sub">MADE BY AMANN — bhatiapvt@gmail.com</div>
+    </footer>
+  </div>
+
+  <div class="pulse" id="pulse"></div>
+  <div class="story" id="story">PRIMING TEXT</div>
+
+  <script>
+    // DOWNLOAD + PREVIEW BUTTONS
+    (function(){
+      const openPreviewBtn = document.getElementById('openPreview');
+      if(openPreviewBtn){
+        openPreviewBtn.addEventListener('click', ()=>{window.open(window.location.href,'_blank');});
+      }
+
+      const downloadBtn = document.getElementById('downloadSite');
+      if(downloadBtn){
+        downloadBtn.addEventListener('click', ()=>{
+          const blob = new Blob([document.documentElement.outerHTML], {type: 'text/html'});
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url; a.download = 'amann-portfolio.html';
+          document.body.appendChild(a); a.click(); a.remove();
+          URL.revokeObjectURL(url);
+        });
+      }
+    })();
+
+    // PULSE FOLLOWER
+    const pulse = document.getElementById('pulse');
+    document.addEventListener('mousemove', e=>{if(pulse){pulse.style.left = e.clientX + 'px'; pulse.style.top = e.clientY + 'px'}});
+
+    // SHOW MICRO STORY WHEN HOVERING A CARD
+    const story = document.getElementById('story');
+    document.querySelectorAll('.card').forEach(card=>{
+      const href = card.dataset.href || (card.querySelector('a.open') && card.querySelector('a.open').href);
+      card.addEventListener('mouseenter', ()=>{
+        const s = card.dataset.story || '';
+        if(story) { story.innerText = s.toUpperCase(); story.classList.add('show'); }
+      });
+      card.addEventListener('mouseleave', ()=>{ if(story) story.classList.remove('show'); });
+      card.addEventListener('focus', ()=>{const s = card.dataset.story || ''; if(story){ story.innerText = s.toUpperCase(); story.classList.add('show'); }});
+      card.addEventListener('blur', ()=>{ if(story) story.classList.remove('show'); });
+      card.addEventListener('keydown', e=>{if(e.key==='Enter'){ if(href) window.open(href,'_blank');}});
+      card.addEventListener('click', e=>{if (e.target.closest('a')) return; if(href) window.open(href, '_blank');});
+    });
+  </script>
+</body>
+</html>
